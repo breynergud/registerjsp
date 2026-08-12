@@ -1,3 +1,19 @@
-/build/ 
-/dist/ 
-/nbproject/private/ 
+# Archivos de compilación y artefactos generados (NetBeans / Ant)
+/build/
+/dist/
+
+# Configuración privada e individual de NetBeans (rutas locales, Tomcat local, estado del IDE)
+/nbproject/private/
+
+# Archivos de variables de entorno, logs y credenciales sensibles
+*.env
+*.log
+*.tmp
+*.bak
+
+# Archivos temporales y del sistema operativo / editores
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
